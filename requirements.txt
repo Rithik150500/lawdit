@@ -1,0 +1,19 @@
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.111.0
+
+# PDF Processing
+# These packages convert PDF documents to images for vision analysis
+pdf2image==1.16.3
+Pillow==10.1.0
+
+# OpenAI Integration
+# The official OpenAI SDK for calling vision and chat APIs
+openai==1.6.1
+
+# Additional Utilities
+# These provide helpful functionality for the pipeline
+python-dotenv==1.0.0  # Load environment variables from .env files
+tqdm==4.66.1          # Progress bars for long-running operations
+requests==2.31.0      # HTTP client used by various components
